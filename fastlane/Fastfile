@@ -273,14 +273,14 @@ platform :mac do
     APPCAST
 
     UI.message("")
-    UI.message("Add this to spezhe-site/appcast.xml (at the TOP of the channel):")
+    UI.message("Add this to appcast.xml (at the TOP of the channel):")
     UI.message("")
     puts appcast_item
     UI.message("")
     UI.important("Next steps:")
     UI.important("1. Edit the release notes in the appcast item above")
-    UI.important("2. Add it to spezhe-site/appcast.xml")
+    UI.important("2. Add it to appcast.xml")
     UI.important("3. Publish the draft release on GitHub")
-    UI.important("4. Push the appcast.xml changes to deploy")
+    UI.important("4. Push the appcast.xml change to main (Sparkle reads it from raw.githubusercontent.com)")
   end
 end
