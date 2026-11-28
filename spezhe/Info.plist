@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>SUFeedURL</key>
-	<string>https://spezhe.com/appcast.xml</string>
+	<string>https://raw.githubusercontent.com/hoyelam/Spezhe/main/appcast.xml</string>
 	<key>SUPublicEDKey</key>
 	<string>Lxyy5EUSwR2j57dZNFqFHN5fHxuxM3PBXk6cGli4n2E=</string>
 	<key>NSMicrophoneUsageDescription</key>

@@ -18,8 +18,7 @@ spezhe/
 │       ├── ViewModels/      # SwiftUI view models
 │       ├── Views/           # SwiftUI views
 │       └── Windows/         # Floating panel controller
-├── spezhe.xcodeproj/        # Xcode project
-└── spezhe-site/             # Website submodule (github.com/hoyelam/Spezhe-website)
+└── spezhe.xcodeproj/        # Xcode project
 ```
 
 ## Key Dependencies
